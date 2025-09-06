@@ -1,0 +1,37 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #111827, rgb(142, 212, 212));
+  font-family: 'Courier New', Courier, monospace;
+}
+.clock-container {
+  background: rgba(0, 0, 0, 0.4); 
+  backdrop-filter: blur(10px);
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.3);
+}
+#digitalClock {
+  font-size: 60px;
+  color: #0ff;
+  text-align: center;
+  text-shadow:
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 40px #0ff,
+    0 0 80px #22f4ff,
+    0 0 90px #22f4ff,
+    0 0 100px #22f4ff;
+}
+@media(max-width: 500px) {
+  #digitalClock {
+    font-size: 40px;
+  }
+  .clock-container {
+    padding: 30px 40px;
+  }
+}
